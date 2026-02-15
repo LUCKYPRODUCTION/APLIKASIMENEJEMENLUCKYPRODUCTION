@@ -1,0 +1,1086 @@
+/* =========================================
+   OPTIMASI UNTUK LAYAR 361px - 900px
+   Semua field dikecilkan agar konten tetap terbaca
+   File CSS tambahan untuk perbaikan responsive
+   ========================================= */
+
+@media (min-width: 361px) and (max-width: 900px) {
+  /* === GLOBAL INPUT FIELDS === */
+  input[type="text"],
+  input[type="number"],
+  input[type="date"],
+  input[type="email"],
+  input[type="tel"],
+  select,
+  textarea {
+    padding: 6px 8px !important;
+    font-size: 12px !important;
+    line-height: 1.3 !important;
+    border-radius: 4px !important;
+  }
+
+  /* Textarea khusus */
+  textarea {
+    padding: 6px 8px !important;
+    min-height: 60px !important;
+  }
+
+  /* === BUTTONS === */
+  button,
+  .btn,
+  .action-btn,
+  .modern-page-header .header-action-btn {
+    padding: 5px 10px !important;
+    font-size: 11px !important;
+    border-radius: 4px !important;
+  }
+
+  /* Tombol dengan icon */
+  button svg,
+  .btn svg {
+    width: 14px !important;
+    height: 14px !important;
+  }
+
+  /* Tombol delete khusus - lebih kecil */
+  button.delete,
+  button.remove,
+  .btn-delete,
+  .btn-remove,
+  [class*="delete"],
+  [class*="remove"] {
+    padding: 3px 6px !important;
+    font-size: 10px !important;
+    min-width: 20px !important;
+    min-height: 20px !important;
+  }
+
+  /* === HEADER & PAGE TITLE === */
+  .modern-page-header {
+    padding: 10px 14px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .modern-page-header .header-info h2 {
+    font-size: 0.95em !important;
+  }
+
+  .modern-page-header .header-subtitle {
+    font-size: 0.7em !important;
+  }
+
+  .modern-page-header .header-icon {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  .modern-page-header .header-icon img {
+    width: 22px !important;
+    height: 22px !important;
+  }
+
+  /* === SEARCH BAR === */
+  #search-bar {
+    padding: 6px 10px !important;
+    font-size: 12px !important;
+  }
+
+  .search-wrapper {
+    max-width: 100% !important;
+  }
+
+  /* === FORM GROUPS & LABELS === */
+  .form-group,
+  .stok-form-group {
+    margin-bottom: 8px !important;
+  }
+
+  .form-group label,
+  .stok-form-group label {
+    font-size: 11px !important;
+    margin-bottom: 3px !important;
+  }
+
+  /* === INVOICE/NOTA FIELDS === */
+  .invoice-info > div {
+    padding: 4px 8px !important;
+    font-size: 11px !important;
+    margin-bottom: 3px !important;
+  }
+
+  .info-value#customer-name,
+  .info-value#order-name,
+  .dateline-value#dateline {
+    padding: 6px 10px !important;
+    font-size: 0.9em !important;
+  }
+
+  /* === TABLE RESPONSIVE === */
+  table th,
+  table td {
+    padding: 5px 4px !important;
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+  }
+
+  table th {
+    font-size: 10px !important;
+  }
+
+  /* === ORDER ITEMS TABLE === */
+  #order-table input,
+  #order-table select {
+    padding: 8px 8px !important;
+    font-size: 14px !important;
+  }
+
+  /* === CUSTOMER & SUPPLIER CARDS === */
+  .customer-card,
+  .supplier-card {
+    padding: 8px !important;
+  }
+
+  .customer-card h3,
+  .supplier-card h3 {
+    font-size: 0.9em !important;
+  }
+
+  .customer-card p,
+  .supplier-card p {
+    font-size: 0.75em !important;
+  }
+
+  /* === MODAL CONTENT === */
+  .modal-content {
+    padding: 10px !important;
+    max-width: 98% !important;
+  }
+
+  .modal h2 {
+    font-size: 1em !important;
+    margin-bottom: 8px !important;
+  }
+
+  /* === HOME PAGE ICONS === */
+  .icon-card {
+    padding: 10px !important;
+  }
+
+  .icon-card .icon img,
+  .icon-card .icon-gif {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .icon-label {
+    font-size: 11px !important;
+  }
+
+  /* === STOK MANAGEMENT === */
+  .stok-filter-select {
+    padding: 8px 10px !important;
+    font-size: 14px !important;
+  }
+
+  .stok-card {
+    padding: 12px !important;
+  }
+
+  .stok-card h3 {
+    font-size: 1em !important;
+  }
+
+  .stok-card-info {
+    font-size: 0.85em !important;
+  }
+
+  /* === PAYMENT SECTION === */
+  .payment-section > div {
+    padding: 4px 6px !important;
+  }
+
+  .payment-section > div span {
+    font-size: 0.7em !important;
+  }
+
+  /* === FOOTER NOTES === */
+  .invoice-footer-notes {
+    font-size: 0.65em !important;
+    padding: 5px !important;
+  }
+
+  /* === TOP SIDEBAR === */
+  .top-sidebar {
+    padding: 8px 12px !important;
+  }
+
+  .top-icon-btn {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .top-icon-btn svg {
+    width: 18px !important;
+    height: 18px !important;
+  }
+
+  /* === BUSINESS INFO === */
+  .business-info {
+    font-size: 0.9em !important;
+    padding: 12px !important;
+  }
+
+  /* === CONTAINER PADDING === */
+  .invoice-container:not(.invoice-view) {
+    padding: 8px !important;
+  }
+
+  /* === HEADER2 INPUTS === */
+  .invoice-container:not(.invoice-view) .header2 input[type="text"],
+  .invoice-container:not(.invoice-view) .header2 input[type="date"],
+  .invoice-container:not(.invoice-view) .header2 input[type="number"],
+  .invoice-container:not(.invoice-view) .header2 select {
+    padding: 5px 8px !important;
+    font-size: 12px !important;
+  }
+
+  /* === ACTIONS SECTION === */
+  .actions {
+    gap: 5px !important;
+    padding: 8px !important;
+  }
+
+  .actions button {
+    padding: 6px 12px !important;
+    font-size: 11px !important;
+  }
+
+  /* === SPECIFIC WIDTH ADJUSTMENTS === */
+  /* Input text dengan width fixed, sesuaikan */
+  input[type="text"][style*="width"] {
+    max-width: 100% !important;
+  }
+
+  /* === GRID LAYOUTS === */
+  #customers-grid,
+  #suppliers-grid {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+  }
+
+  /* === EXPENSE ITEMS === */
+  #expense-items-table input,
+  #expense-items-table select,
+  #expense-items-table-inline input,
+  #expense-items-table-inline select {
+    padding: 8px 10px !important;
+    font-size: 14px !important;
+  }
+
+  /* === BOOKKEEPING TABLE === */
+  .bk-table th,
+  .bk-table td {
+    padding: 8px 6px !important;
+    font-size: 13px !important;
+  }
+
+  .bk-table th {
+    font-size: 12px !important;
+  }
+
+  /* === ORDER ITEMS - MOBILE VIEW === */
+  .invoice-container:not(.invoice-view) #order-items input,
+  .invoice-container:not(.invoice-view) #order-items select {
+    padding: 10px 8px !important;
+    font-size: 14px !important;
+  }
+
+  /* === INVOICE HEADER === */
+  .invoice-header2-left {
+    padding: 14px 20px !important;
+  }
+
+  /* === HOME HEADER === */
+  .home-header h1 {
+    font-size: 1.1em !important;
+    margin-bottom: 10px !important;
+  }
+
+  .home-logo {
+    width: 60px !important;
+    height: 60px !important;
+  }
+
+  /* === SPACING GLOBAL === */
+  body {
+    font-size: 13px !important;
+  }
+
+  h1, h2, h3, h4 {
+    margin-top: 8px !important;
+    margin-bottom: 6px !important;
+  }
+
+  p {
+    margin-bottom: 6px !important;
+  }
+}
+
+/* =========================================
+   MODE PORTRAIT - Tabel Extra Kompak
+   Semua konten tabel dikecilkan agar tidak perlu scroll
+   ========================================= */
+@media (min-width: 361px) and (max-width: 900px) and (orientation: portrait) {
+  /* Tabel umum - sangat kompak, no horizontal scroll */
+  table {
+    font-size: 9px !important;
+    width: 100% !important;
+    table-layout: auto !important;
+    display: table !important;
+  }
+
+  table th,
+  table td {
+    padding: 2px 1px !important;
+    font-size: 8.5px !important;
+    line-height: 1.1 !important;
+    vertical-align: middle !important;
+  }
+
+  table th {
+    font-size: 7.5px !important;
+    font-weight: 600 !important;
+    padding: 3px 1px !important;
+  }
+
+  /* Kolom nominal/angka - PENTING, selalu terlihat penuh */
+  table td[style*="text-align: right"],
+  table td.price,
+  table td.total,
+  table td.amount,
+  table th:nth-last-child(-n+2),
+  table td:nth-last-child(-n+2) {
+    white-space: nowrap !important;
+    text-align: right !important;
+    font-weight: 600 !important;
+    min-width: 45px !important;
+    font-size: 9px !important;
+  }
+
+  /* Kolom nama/deskripsi - bisa wrap jika perlu */
+  table td:first-child,
+  table td.item-name,
+  table td.description {
+    white-space: normal !important;
+    word-break: break-word !important;
+    max-width: 80px !important;
+    font-size: 8px !important;
+  }
+
+  /* Kolom qty, size, satuan - compact */
+  table td.qty,
+  table td.size,
+  table td.unit,
+  table th.qty,
+  table th.size,
+  table th.unit {
+    white-space: nowrap !important;
+    text-align: center !important;
+    min-width: 30px !important;
+    max-width: 40px !important;
+  }
+
+  /* Order items table */
+  #order-table,
+  #order-items {
+    font-size: 8.5px !important;
+    display: table !important;
+    width: 100% !important;
+  }
+
+  #order-table th,
+  #order-table td,
+  #order-items th,
+  #order-items td {
+    padding: 2px 1px !important;
+    font-size: 8.5px !important;
+  }
+
+  #order-table input,
+  #order-table select {
+    padding: 2px 2px !important;
+    font-size: 9px !important;
+    min-height: 22px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Input number untuk qty dan harga - compact tapi jelas */
+  #order-table input[type="number"],
+  #expense-items-table input[type="number"] {
+    text-align: center !important;
+    font-weight: 600 !important;
+    font-size: 9px !important;
+  }
+
+  /* Expense items table */
+  #expense-items-table,
+  #expense-items-table-inline {
+    font-size: 8.5px !important;
+    display: table !important;
+    width: 100% !important;
+  }
+
+  #expense-items-table th,
+  #expense-items-table td,
+  #expense-items-table-inline th,
+  #expense-items-table-inline td {
+    padding: 2px 1px !important;
+    font-size: 8.5px !important;
+  }
+
+  #expense-items-table input,
+  #expense-items-table select,
+  #expense-items-table-inline input,
+  #expense-items-table-inline select {
+    padding: 2px 2px !important;
+    font-size: 9px !important;
+    min-height: 22px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Bookkeeping table */
+  .bk-table {
+    font-size: 7.5px !important;
+    display: table !important;
+    width: 100% !important;
+    table-layout: auto !important;
+  }
+
+  .bk-table th,
+  .bk-table td {
+    padding: 2px 1px !important;
+    font-size: 7.5px !important;
+    line-height: 1.1 !important;
+  }
+
+  .bk-table th {
+    font-size: 7.5px !important;
+    white-space: nowrap !important;
+  }
+
+  /* Kolom nominal di bookkeeping - PRIORITAS */
+  .bk-table td:nth-child(4),
+  .bk-table td:nth-child(5),
+  .bk-table th:nth-child(4),
+  .bk-table th:nth-child(5) {
+    white-space: nowrap !important;
+    font-weight: 600 !important;
+    text-align: right !important;
+    min-width: 50px !important;
+    font-size: 7.5px !important;
+  }
+
+  /* Tombol dalam tabel - extra compact */
+  table button,
+  table .btn {
+    padding: 1px 3px !important;
+    font-size: 7px !important;
+    min-height: 18px !important;
+    min-width: 18px !important;
+  }
+
+  table button svg,
+  table .btn svg {
+    width: 10px !important;
+    height: 10px !important;
+  }
+
+  /* Tombol hapus di tabel */
+  .remove-item,
+  .remove-expense-item {
+    padding: 1px !important;
+    min-width: 16px !important;
+    min-height: 16px !important;
+    font-size: 7px !important;
+  }
+
+  .remove-item svg,
+  .remove-expense-item svg {
+    width: 9px !important;
+    height: 9px !important;
+  }
+
+  /* Item name di tabel */
+  .item-name,
+  .expense-item-name {
+    font-size: 8px !important;
+    padding: 2px 2px !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+  }
+
+  /* Total per item - highlight */
+  .item-total,
+  .expense-item-total {
+    font-weight: 700 !important;
+    white-space: nowrap !important;
+    text-align: right !important;
+    font-size: 9px !important;
+    background: #ffe5b4 !important;
+  }
+
+  /* Wrapper tabel - NO horizontal scroll */
+  .table-wrapper,
+  .bk-table-wrap {
+    width: 100% !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+  }
+
+  /* Tabel wrapper untuk invoice */
+  .invoice-container table {
+    width: 100% !important;
+    table-layout: auto !important;
+  }
+
+  /* Summary section di bawah tabel - compact */
+  .summary-section,
+  .payment-summary {
+    font-size: 9px !important;
+    padding: 4px !important;
+  }
+
+  .summary-row {
+    padding: 2px 0 !important;
+  }
+
+  .summary-label {
+    font-size: 8.5px !important;
+  }
+
+  .summary-value {
+    font-size: 9.5px !important;
+    font-weight: 700 !important;
+    white-space: nowrap !important;
+  }
+
+  /* Grid Icon - 3 kolom untuk portrait */
+  .icon-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 8px !important;
+    padding: 10px !important;
+  }
+
+  .icon-card {
+    padding: 8px !important;
+    min-height: auto !important;
+  }
+
+  .icon-card .icon img,
+  .icon-card .icon-gif {
+    width: 35px !important;
+    height: 35px !important;
+  }
+
+  .icon-label {
+    font-size: 9px !important;
+    line-height: 1.2 !important;
+    margin-top: 4px !important;
+  }
+
+  /* Container tabel lebih kompak */
+  .invoice-container:not(.invoice-view) {
+    padding: 6px !important;
+  }
+
+  /* Customer & Supplier grid - 1 kolom */
+  #customers-grid,
+  #suppliers-grid {
+    grid-template-columns: 1fr !important;
+    gap: 8px !important;
+  }
+
+  .customer-card,
+  .supplier-card {
+    padding: 6px !important;
+  }
+
+  .customer-card h3,
+  .supplier-card h3 {
+    font-size: 0.8em !important;
+  }
+
+  .customer-card p,
+  .supplier-card p {
+    font-size: 0.65em !important;
+    line-height: 1.2 !important;
+  }
+
+  /* === DAFTAR BELANJA - Shopping List === */
+  /* Shopping list table responsive */
+  .shopping-item-row {
+    display: grid !important;
+    grid-template-columns: 1fr 55px 75px 38px !important;
+    gap: 5px !important;
+    padding: 8px 5px !important;
+    font-size: 10px !important;
+    align-items: center !important;
+  }
+
+  /* Shopping search input */
+  #shopping-search-input {
+    padding: 10px 14px !important;
+    font-size: 13px !important;
+  }
+
+  /* Shopping list buttons */
+  .ambil-stok-btn,
+  .batal-stok-btn,
+  .mark-done-btn {
+    padding: 5px 9px !important;
+    font-size: 10px !important;
+    min-height: 28px !important;
+    white-space: nowrap !important;
+    line-height: 1.2 !important;
+  }
+
+  /* Shopping modal grid */
+  #shopping-items-container {
+    padding: 14px !important;
+  }
+
+  #shopping-items-container > div[style*="grid-template-columns"] {
+    grid-template-columns: 1fr 52px 52px 72px 30px !important;
+    gap: 5px !important;
+    font-size: 9px !important;
+    padding: 5px 3px !important;
+  }
+
+  .shopping-item-row[style*="grid-template-columns"] {
+    grid-template-columns: 1fr 52px 52px 72px 30px !important;
+    gap: 5px !important;
+    padding: 5px 3px !important;
+  }
+
+  .shopping-item-row input[type="text"],
+  .shopping-item-row input[type="number"],
+  .shop-item-name,
+  .shop-item-quantity,
+  .shop-item-unit {
+    padding: 5px 4px !important;
+    font-size: 10px !important;
+    min-height: 26px !important;
+    border: 1.5px solid #e2e8f0 !important;
+    border-radius: 5px !important;
+  }
+
+  /* Shopping list category sections */
+  div[style*="border-left: 4px solid"] {
+    padding: 14px !important;
+  }
+
+  /* Shopping list select checkboxes */
+  .shopping-item-checkbox,
+  .select-all-category {
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  /* Remove shop item button */
+  .remove-shop-item-btn {
+    width: 30px !important;
+    height: 30px !important;
+    min-width: 30px !important;
+    padding: 3px !important;
+  }
+
+  .remove-shop-item-btn svg {
+    width: 13px !important;
+    height: 13px !important;
+  }
+
+  /* Toggle stok button */
+  .toggle-stok-btn {
+    width: 72px !important;
+    height: 30px !important;
+    padding: 4px 7px !important;
+    font-size: 9px !important;
+    line-height: 1.1 !important;
+  }
+
+  /* Shopping list save/cancel buttons */
+  #save-shopping-list-btn,
+  #cancel-shopping-list-btn,
+  #add-shopping-item-btn {
+    padding: 11px 16px !important;
+    font-size: 13px !important;
+  }
+}
+
+/* Portrait 361-500px - Icon grid 2x2 */
+@media (min-width: 361px) and (max-width: 500px) and (orientation: portrait) {
+  .icon-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 6px !important;
+    padding: 8px !important;
+  }
+
+  .icon-card {
+    padding: 6px !important;
+  }
+
+  .icon-card .icon img,
+  .icon-card .icon-gif {
+    width: 30px !important;
+    height: 30px !important;
+  }
+
+  .icon-label {
+    font-size: 8px !important;
+  }
+
+  /* Tabel lebih kecil lagi, tapi nominal tetap terlihat */
+  table th,
+  table td {
+    padding: 1px !important;
+    font-size: 7.5px !important;
+  }
+
+  table th {
+    font-size: 7px !important;
+  }
+
+  /* Kolom nominal TETAP besar dan jelas */
+  table td.price,
+  table td.total,
+  table td.amount,
+  table th:nth-last-child(-n+2),
+  table td:nth-last-child(-n+2) {
+    font-size: 7.5px !important;
+    font-weight: 700 !important;
+    min-width: 40px !important;
+  }
+
+  #order-table input,
+  #order-table select,
+  #expense-items-table input,
+  #expense-items-table select {
+    padding: 2px 1px !important;
+    font-size: 8.5px !important;
+    min-height: 20px !important;
+  }
+
+  /* Input number untuk nominal */
+  #order-table input[type="number"],
+  #expense-items-table input[type="number"] {
+    font-size: 8.5px !important;
+    font-weight: 600 !important;
+  }
+
+  /* Total highlight */
+  .item-total,
+  .expense-item-total {
+    font-size: 8.5px !important;
+    padding: 2px 1px !important;
+  }
+
+  /* Summary nilai tetap jelas */
+  .summary-value {
+    font-size: 9px !important;
+    font-weight: 700 !important;
+  }
+
+  /* === DAFTAR BELANJA 361-500px === */
+  /* Shopping list extra compact */
+  .shopping-item-row {
+    grid-template-columns: 1fr 45px 65px 32px !important;
+    gap: 4px !important;
+    padding: 6px 3px !important;
+    font-size: 9px !important;
+  }
+
+  #shopping-items-container > div[style*="grid-template-columns"] {
+    grid-template-columns: 1fr 45px 45px 65px 26px !important;
+    gap: 4px !important;
+    font-size: 8.5px !important;
+    padding: 4px 2px !important;
+  }
+
+  .shopping-item-row[style*="grid-template-columns"] {
+    grid-template-columns: 1fr 45px 45px 65px 26px !important;
+    gap: 4px !important;
+    padding: 4px 2px !important;
+  }
+
+  .shopping-item-row input,
+  .shop-item-name,
+  .shop-item-quantity,
+  .shop-item-unit {
+    padding: 4px 3px !important;
+    font-size: 9px !important;
+    min-height: 24px !important;
+  }
+
+  .remove-shop-item-btn {
+    width: 26px !important;
+    height: 26px !important;
+    min-width: 26px !important;
+  }
+
+  .remove-shop-item-btn svg {
+    width: 11px !important;
+    height: 11px !important;
+  }
+
+  .toggle-stok-btn {
+    width: 65px !important;
+    height: 26px !important;
+    padding: 3px 5px !important;
+    font-size: 8px !important;
+  }
+
+  .ambil-stok-btn,
+  .batal-stok-btn,
+  .mark-done-btn {
+    padding: 4px 6px !important;
+    font-size: 8.5px !important;
+    min-height: 24px !important;
+  }
+
+  #shopping-search-input {
+    padding: 8px 10px !important;
+    font-size: 11px !important;
+  }
+
+  #save-shopping-list-btn,
+  #cancel-shopping-list-btn,
+  #add-shopping-item-btn {
+    padding: 9px 12px !important;
+    font-size: 11px !important;
+  }
+}
+
+/* Portrait 501-700px - Icon grid 3x3 */
+@media (min-width: 501px) and (max-width: 700px) and (orientation: portrait) {
+  .icon-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+}
+
+/* Portrait 701-900px - Icon grid 3x3 lebih besar */
+@media (min-width: 701px) and (max-width: 900px) and (orientation: portrait) {
+  .icon-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  .icon-card .icon img,
+  .icon-card .icon-gif {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .icon-label {
+    font-size: 10px !important;
+  }
+}
+
+/* === RANGE 361-500px - Extra kompak === */
+@media (min-width: 361px) and (max-width: 500px) {
+  input[type="text"],
+  input[type="number"],
+  input[type="date"],
+  input[type="email"],
+  input[type="tel"],
+  select {
+    padding: 4px 6px !important;
+    font-size: 11px !important;
+  }
+
+  button,
+  .btn,
+  .action-btn {
+    padding: 4px 8px !important;
+    font-size: 10px !important;
+  }
+
+  .modern-page-header .header-info h2 {
+    font-size: 0.85em !important;
+  }
+
+  table th,
+  table td {
+    padding: 4px 3px !important;
+    font-size: 10px !important;
+    line-height: 1.1 !important;
+  }
+
+  table th {
+    font-size: 9px !important;
+  }
+
+  .modal-content {
+    padding: 8px !important;
+  }
+
+  .invoice-info > div {
+    padding: 3px 6px !important;
+    font-size: 10px !important;
+  }
+
+  .icon-card {
+    padding: 8px !important;
+  }
+
+  .icon-card .icon img,
+  .icon-card .icon-gif {
+    width: 35px !important;
+    height: 35px !important;
+  }
+
+  .icon-label {
+    font-size: 10px !important;
+  }
+
+  .home-header h1 {
+    font-size: 0.95em !important;
+  }
+
+  .home-logo {
+    width: 50px !important;
+    height: 80px !important;
+  }
+
+  .top-sidebar {
+    padding: 6px 10px !important;
+  }
+
+  #search-bar {
+    padding: 5px 8px !important;
+    font-size: 11px !important;
+  }
+
+  .form-group,
+  .stok-form-group {
+    margin-bottom: 5px !important;
+  }
+
+  .form-group label,
+  .stok-form-group label {
+    font-size: 10px !important;
+    margin-bottom: 2px !important;
+  }
+}
+
+/* === RANGE 501-700px - Medium kompak === */
+@media (min-width: 501px) and (max-width: 700px) {
+  /* Gunakan ukuran standar dari 361-900px */
+  /* Hanya override jika perlu penyesuaian khusus */
+  
+  #customers-grid,
+  #suppliers-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .modal-content {
+    max-width: 92% !important;
+  }
+}
+
+/* === RANGE 701-900px - Sedikit lebih besar === */
+@media (min-width: 701px) and (max-width: 900px) {
+  input[type="text"],
+  input[type="number"],
+  input[type="date"],
+  input[type="email"],
+  input[type="tel"],
+  select {
+    padding: 9px 12px !important;
+    font-size: 14px !important;
+  }
+
+  button,
+  .btn,
+  .action-btn {
+    padding: 9px 16px !important;
+    font-size: 14px !important;
+  }
+
+  .modern-page-header .header-info h2 {
+    font-size: 1.15em !important;
+  }
+
+  #customers-grid,
+  #suppliers-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .modal-content {
+    max-width: 90% !important;
+  }
+
+  table th,
+  table td {
+    padding: 9px 7px !important;
+    font-size: 13.5px !important;
+  }
+
+  .home-header h1 {
+    font-size: 1.4em !important;
+  }
+
+  .home-logo {
+    width: 85px !important;
+    height: 85px !important;
+  }
+}
+
+/* === LANDSCAPE MODE ADJUSTMENTS === */
+@media (min-width: 361px) and (max-width: 900px) and (orientation: landscape) {
+  /* Saat landscape, beri sedikit lebih banyak ruang vertikal */
+  .modal-content {
+    max-height: 90vh !important;
+    overflow-y: auto !important;
+    padding: 6px !important;
+  }
+
+  .invoice-container {
+    max-height: 88vh !important;
+    overflow-y: auto !important;
+  }
+
+  .top-sidebar {
+    padding: 5px 10px !important;
+  }
+
+  input[type="text"],
+  input[type="number"],
+  input[type="date"],
+  select {
+    padding: 4px 6px !important;
+    font-size: 11px !important;
+  }
+
+  button,
+  .btn {
+    padding: 4px 8px !important;
+    font-size: 10px !important;
+  }
+
+  table th,
+  table td {
+    padding: 3px 4px !important;
+    font-size: 10px !important;
+  }
+
+  .modern-page-header {
+    padding: 6px 10px !important;
+  }
+
+  .home-header h1 {
+    font-size: 0.9em !important;
+  }
+}
